@@ -95,9 +95,14 @@
 104. Maximum Depth of Binary Tree
 2124. Check if All A's Appears Before All B's
 226. Invert Binary Tree
+
 1352. Product of the Last K Numbers
 3411. Maximum Subarray With Equal Products
 404. Sum of Left Leaves
 3360. Stone Removal Game
 110. Balanced Binary Tree
 637. Average of Levels in Binary Tree
+700. Search in a Binary Search Tree
+1379. Find a Corresponding Node of a Binary Tree in a Clone of That Tree
+2236. Root Equals Sum of Children
+2331. Evaluate Boolean Binary Tree
