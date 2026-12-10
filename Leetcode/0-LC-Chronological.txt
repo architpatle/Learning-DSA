@@ -120,3 +120,4 @@
 2525. Categorize Box According to Criteria
 114. Flatten Binary Tree to Linked List
 2347. Best Poker Hand
+36. Valid Sudoku
