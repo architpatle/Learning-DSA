@@ -122,3 +122,6 @@
 2347. Best Poker Hand
 36. Valid Sudoku
 108. Convert Sorted Array to Binary Search Tree
+2295. Replace Elements in an Array
+98. Validate Binary Search Tree
+783. Minimum Distance Between BST Nodes
