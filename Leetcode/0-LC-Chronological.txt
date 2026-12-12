@@ -125,3 +125,4 @@
 2295. Replace Elements in an Array
 98. Validate Binary Search Tree
 783. Minimum Distance Between BST Nodes
+530. Minimum Absolute Difference in BST
