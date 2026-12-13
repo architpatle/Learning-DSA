@@ -126,3 +126,5 @@
 98. Validate Binary Search Tree
 783. Minimum Distance Between BST Nodes
 530. Minimum Absolute Difference in BST
+230. Kth Smallest Element in a BST
+109. Convert Sorted List to Binary Search Tree
