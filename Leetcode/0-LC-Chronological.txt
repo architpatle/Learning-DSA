@@ -129,3 +129,9 @@
 230. Kth Smallest Element in a BST
 109. Convert Sorted List to Binary Search Tree
 1844. Replace All Digits with Characters
+
+235. Lowest Common Ancestor of a Binary Search Tree
+1008. Construct Binary Search Tree from Preorder Traversal
+653. Two Sum IV - Input is a BST
+680. Valid Palindrome II
+821. Shortest Distance to a Character
