@@ -135,3 +135,7 @@
 653. Two Sum IV - Input is a BST
 680. Valid Palindrome II
 821. Shortest Distance to a Character
+99. Recover Binary Search Tree
+116. Populating Next Right Pointers in Each Node
+1992. Find All Groups of Farmland
+463. Island Perimeter
