@@ -139,3 +139,7 @@
 116. Populating Next Right Pointers in Each Node
 1992. Find All Groups of Farmland
 463. Island Perimeter
+173. Binary Search Tree Iterator
+1572. Matrix Diagonal Sum
+2500. Delete Greatest Value in Each Row
+199. Binary Tree Right Side View
