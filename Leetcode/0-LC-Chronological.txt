@@ -143,3 +143,6 @@
 1572. Matrix Diagonal Sum
 2500. Delete Greatest Value in Each Row
 199. Binary Tree Right Side View
+566. Reshape the Matrix
+832. Flipping an Image
+103. Binary Tree Zigzag Level Order Traversal
