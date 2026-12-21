@@ -152,3 +152,5 @@
 2215. Find the Difference of Two Arrays
 1207. Unique Number of Occurrences
 1961. Check If String Is a Prefix of Array
+1672. Richest Customer Wealth
+2022. Convert 1D Array Into 2D Array
