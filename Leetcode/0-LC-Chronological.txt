@@ -154,3 +154,8 @@
 1961. Check If String Is a Prefix of Array
 1672. Richest Customer Wealth
 2022. Convert 1D Array Into 2D Array
+
+3898. Find the Degree of Each Vertex
+3643. Flip Square Submatrix Vertically
+222. Count Complete Tree Nodes
+513. Find Bottom Left Tree Value
