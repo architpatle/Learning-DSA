@@ -159,3 +159,8 @@
 3643. Flip Square Submatrix Vertically
 222. Count Complete Tree Nodes
 513. Find Bottom Left Tree Value
+3545. Minimum Deletions for At Most K Distinct Characters
+3127. Make a Square with the Same Color
+2643. Row With Maximum Ones
+107. Binary Tree Level Order Traversal II
+515. Find Largest Value in Each Tree Row
