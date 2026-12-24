@@ -164,3 +164,8 @@
 2643. Row With Maximum Ones
 107. Binary Tree Level Order Traversal II
 515. Find Largest Value in Each Tree Row
+200. Number of Islands
+994. Rotting Oranges
+867. Transpose Matrix
+117. Populating Next Right Pointers in Each Node II
+1441. Build an Array With Stack Operations
