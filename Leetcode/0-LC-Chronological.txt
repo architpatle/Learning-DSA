@@ -169,3 +169,6 @@
 867. Transpose Matrix
 117. Populating Next Right Pointers in Each Node II
 1441. Build an Array With Stack Operations
+319. Bulb Switcher
+3242. Design Neighbor Sum Service
+445. Add Two Numbers II
