@@ -173,3 +173,5 @@
 3242. Design Neighbor Sum Service
 445. Add Two Numbers II
 1351. Count Negative Numbers in a Sorted Matrix
+3842. Toggle Light Bulbs
+705. Design HashSet
