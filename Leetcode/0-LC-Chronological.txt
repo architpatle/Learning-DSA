@@ -175,3 +175,4 @@
 1351. Count Negative Numbers in a Sorted Matrix
 3842. Toggle Light Bulbs
 705. Design HashSet
+3894. Traffic Signal Color
