@@ -176,6 +176,11 @@
 3842. Toggle Light Bulbs
 705. Design HashSet
 3894. Traffic Signal Color
+
 3964. Minimum Lights to Illuminate a Road
 706. Design HashMap
 606. Construct String from Binary Tree
+2. Add Two Numbers
+3. Longest Substring Without Repeating Characters
+205. Isomorphic Strings
+207. Course Schedule
