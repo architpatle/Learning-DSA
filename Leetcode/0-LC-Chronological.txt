@@ -186,3 +186,7 @@
 207. Course Schedule
 2053. Kth Distinct String in an Array
 1791. Find Center of Star Graph
+278. First Bad Version
+23. Merge k Sorted Lists
+229. Majority Element II
+210. Course Schedule II
